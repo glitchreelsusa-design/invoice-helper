@@ -1,0 +1,9 @@
+Rewrite these job notes as one invoice line description.
+
+Rules:
+- One sentence, 20 words maximum.
+- Use only facts in the notes. Do not add work that isn't listed.
+- Do not include prices, dates or totals.
+- If the notes are too unclear to describe, reply exactly: NEEDS REVIEW
+
+Notes: {your job notes}
